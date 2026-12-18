@@ -1,0 +1,11 @@
+drone_mission:
+  ros__parameters:
+    waypoints_dx: [4.6, 7.0, 8.2, 6.4, 4.6]
+    waypoints_dy: [-0.1, 1.4, 0.5, -1.1, -0.4]
+    heuristic_weight: 1.5
+    neighborhood: 8
+    safety_margin: 0.8
+    max_speed: 0.8
+    goal_tolerance: 0.20
+    takeoff_altitude: 1.5
+    smoothing_mode: "until_converged"

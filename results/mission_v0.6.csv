@@ -1,0 +1,2 @@
+max_speed,safety_margin,total_dist_m,duration_s,replans,min_lidar_m
+0.6,0.8,13.093,32.5,0,inf
